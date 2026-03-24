@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+@layer components{
+    .font-principal {font-family: "Press Start 2P", system-ui};
+    .font-family{font-family: "Inter", sans-serif}
+}
